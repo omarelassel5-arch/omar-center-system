@@ -1,0 +1,2 @@
+-- seed.sql
+-- Use this to inspect how tables are created. The server auto-creates DB on first run.
